@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-27T19:56:28.498Z",
-  "windowStart": "2026-11-27",
-  "windowEnd": "2028-01-01",
+  "generatedAt": "2026-11-28T18:56:01.827Z",
+  "windowStart": "2026-11-28",
+  "windowEnd": "2028-01-02",
   "counts": {
-    "total": 63,
-    "fromFeeds": 56,
+    "total": 60,
+    "fromFeeds": 54,
     "curated": 3,
-    "carriedForward": 4,
+    "carriedForward": 3,
     "feedsOk": 11,
     "feedsFailed": 2
   },
@@ -75,7 +75,7 @@
       "temple": "Hindu Temple & Community Center",
       "feedType": "js-data",
       "ok": true,
-      "count": 20
+      "count": 18
     },
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
@@ -91,36 +91,6 @@
     }
   ],
   "events": [
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Sankata Hara Chaturthi",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Ganesh Abhishekam",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Sankatahara Chaturthi",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2529/-/sankatahara-chaturthi.html",
-      "source": "rss"
-    },
     {
       "temple": "Shiva Murugan Temple",
       "city": "Concord",
@@ -624,7 +594,7 @@
     {
       "temple": "Hindu Temple & Community Center",
       "city": "Sunnyvale",
-      "title": "Sankata Hara Chaturthi",
+      "title": "Jagannath Pooja",
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "time": null,
@@ -634,7 +604,7 @@
     {
       "temple": "Hindu Temple & Community Center",
       "city": "Sunnyvale",
-      "title": "Jagannath Pooja",
+      "title": "Sankata Hara Chaturthi",
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "time": null,
