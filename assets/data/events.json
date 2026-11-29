@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-28T18:56:01.827Z",
-  "windowStart": "2026-11-28",
-  "windowEnd": "2028-01-02",
+  "generatedAt": "2026-11-29T19:14:01.235Z",
+  "windowStart": "2026-11-29",
+  "windowEnd": "2028-01-03",
   "counts": {
-    "total": 60,
-    "fromFeeds": 54,
+    "total": 59,
+    "fromFeeds": 56,
     "curated": 3,
-    "carriedForward": 3,
-    "feedsOk": 11,
-    "feedsFailed": 2
+    "carriedForward": 0,
+    "feedsOk": 13,
+    "feedsFailed": 0
   },
   "sources": [
     {
@@ -20,14 +20,14 @@
     {
       "temple": "Shiva Murugan Temple",
       "feedType": "rss",
-      "ok": false,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 2
     },
     {
       "temple": "Sri Ashta Lakshmi Temple",
       "feedType": "tribe",
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 0
     },
     {
       "temple": "Vijay's Sherawali Temple (East Bay Hindu Community Center)",
@@ -91,26 +91,6 @@
     }
   ],
   "events": [
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "All Deities Abhishekam",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2530/-/all-deities-abhishekam.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Rathostavam & Annadanam",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "time": "06:00 PM",
-      "url": "/events/rathostavam",
-      "source": "seva-json"
-    },
     {
       "temple": "Hindu Temple & Community Center",
       "city": "Sunnyvale",
@@ -244,21 +224,21 @@
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
-      "title": "Rathostavam & Annadanam",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "time": "06:00 PM",
-      "url": "/events/rathostavam",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
       "title": "Pradosham - Rudraabhishekam",
       "startDate": "2026-12-05",
       "endDate": "2026-12-05",
       "time": "06:30 PM",
       "url": "/events/pradosham",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Rathostavam & Annadanam",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "time": "06:00 PM",
+      "url": "/events/rathostavam",
       "source": "seva-json"
     },
     {
@@ -470,6 +450,16 @@
       "time": null,
       "url": "https://livermoretemple.org/cms/specialevents/sri-vaikuntha-ekadasi/",
       "source": "wp-rest"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Rathostavam & Annadanam",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "time": "06:00 PM",
+      "url": "/events/rathostavam",
+      "source": "seva-json"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
