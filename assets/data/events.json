@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T19:14:01.235Z",
-  "windowStart": "2026-11-29",
-  "windowEnd": "2028-01-03",
+  "generatedAt": "2026-12-01T00:04:08.009Z",
+  "windowStart": "2026-11-30",
+  "windowEnd": "2028-01-04",
   "counts": {
-    "total": 59,
-    "fromFeeds": 56,
+    "total": 60,
+    "fromFeeds": 57,
     "curated": 3,
     "carriedForward": 0,
     "feedsOk": 13,
@@ -21,7 +21,7 @@
       "temple": "Shiva Murugan Temple",
       "feedType": "rss",
       "ok": true,
-      "count": 2
+      "count": 4
     },
     {
       "temple": "Sri Ashta Lakshmi Temple",
@@ -45,7 +45,7 @@
       "temple": "Shirdi Sai Parivaar",
       "feedType": "tribe",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "temple": "Sri Krishna Balaram Mandir",
@@ -57,7 +57,7 @@
       "temple": "Sri Sharadamba Temple (SEVA)",
       "feedType": "seva-json",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
@@ -75,7 +75,7 @@
       "temple": "Hindu Temple & Community Center",
       "feedType": "js-data",
       "ok": true,
-      "count": 18
+      "count": 17
     },
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
@@ -91,46 +91,6 @@
     }
   ],
   "events": [
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Lakshmi Narasimha Abhishekam",
-      "startDate": "2026-11-29",
-      "endDate": "2026-11-29",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Karthigai Deepam Celebrations, Krishna Sashti & Murugan Thirukalyanam",
-      "startDate": "2026-11-29",
-      "endDate": "2026-11-29",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2531/-/karthigai-deepam-celebrations,-krishna-sashti-murugan-thirukalyanam.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Shashthi - Archana",
-      "startDate": "2026-11-29",
-      "endDate": "2026-11-29",
-      "time": "06:00 PM",
-      "url": "/events/shashthi",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Krishna Ashtami, Karthigai Somavaram - 3",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2532/-/krishna-ashtami,-karthigai-somavaram-3.html",
-      "source": "rss"
-    },
     {
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
       "city": "Livermore",
@@ -162,6 +122,16 @@
       "source": "seva-json"
     },
     {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2533/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "source": "rss"
+    },
+    {
       "temple": "Sri Kamakshi Community Center (SKCC)",
       "city": "Morgan Hill",
       "title": "Pooram Puja",
@@ -170,6 +140,16 @@
       "time": "6:00 PM – 8:00 PM",
       "url": "https://srikamakshi.org/events.html",
       "source": "firebase-rtdb"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-03",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2534/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "source": "rss"
     },
     {
       "temple": "Vedanta Society Berkeley",
@@ -202,6 +182,16 @@
       "source": "js-data"
     },
     {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Krishna Ekadasi",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2536/-/krishna-ekadasi.html",
+      "source": "rss"
+    },
+    {
       "temple": "Hindu Temple & Community Center",
       "city": "Sunnyvale",
       "title": "Sri Venkateshwara Abhishekam",
@@ -220,6 +210,16 @@
       "time": "9:00 AM – 2:00 PM",
       "url": "https://shirdisaiparivaar.org/event/ssp-seva-day-2026/",
       "source": "tribe"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Health & Well Being Puja & Pradhosham, Monthly Temple Pradhakshina, Monthly Medical Camp",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2537/-/health-well-being-puja-pradhosham,-monthly-temple-pradhakshina,-monthly-medical-camp.html",
+      "source": "rss"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -312,6 +312,16 @@
       "source": "js-data"
     },
     {
+      "temple": "Shirdi Sai Parivaar",
+      "city": "Milpitas",
+      "title": "Sai Satcharita Parayan",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "time": "8:00 AM – 8:00 PM",
+      "url": "https://shirdisaiparivaar.org/event/sai-satcharita-parayan/",
+      "source": "tribe"
+    },
+    {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
       "title": "Rathostavam & Annadanam",
@@ -334,21 +344,21 @@
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
-      "title": "Shashthi - Archana",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "time": "06:00 PM",
-      "url": "/events/shashthi",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
       "title": "Monday Rudrabhishekam",
       "startDate": "2026-12-14",
       "endDate": "2026-12-14",
       "time": "7:00 PM",
       "url": "/events/monday-rudrabhishekam-",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Shashthi - Archana",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "time": "06:00 PM",
+      "url": "/events/shashthi",
       "source": "seva-json"
     },
     {
