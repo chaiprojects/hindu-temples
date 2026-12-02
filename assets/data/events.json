@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T00:04:08.009Z",
-  "windowStart": "2026-11-30",
-  "windowEnd": "2028-01-04",
+  "generatedAt": "2026-12-02T08:59:43.608Z",
+  "windowStart": "2026-12-02",
+  "windowEnd": "2028-01-06",
   "counts": {
-    "total": 60,
-    "fromFeeds": 57,
+    "total": 59,
+    "fromFeeds": 54,
     "curated": 3,
-    "carriedForward": 0,
-    "feedsOk": 13,
-    "feedsFailed": 0
+    "carriedForward": 2,
+    "feedsOk": 11,
+    "feedsFailed": 2
   },
   "sources": [
     {
@@ -39,13 +39,13 @@
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
       "feedType": "wp-rest",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "temple": "Shirdi Sai Parivaar",
       "feedType": "tribe",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "temple": "Sri Krishna Balaram Mandir",
@@ -57,13 +57,13 @@
       "temple": "Sri Sharadamba Temple (SEVA)",
       "feedType": "seva-json",
       "ok": true,
-      "count": 14
+      "count": 16
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
       "feedType": "firebase-rtdb",
       "ok": true,
-      "count": 6
+      "count": 4
     },
     {
       "temple": "Sri Sai Temple",
@@ -80,8 +80,8 @@
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
       "feedType": "tribe",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "HTTP 500"
     },
     {
       "temple": "Sankat Mochan Hanuman Temple (Mount Madonna)",
@@ -91,56 +91,6 @@
     }
   ],
   "events": [
-    {
-      "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
-      "city": "Livermore",
-      "title": "Kaala Bhairava Jayanthi",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "time": null,
-      "url": "https://livermoretemple.org/cms/specialevents/kaala-bhairava-jayanthi/",
-      "source": "wp-rest"
-    },
-    {
-      "temple": "Sri Kamakshi Community Center (SKCC)",
-      "city": "Morgan Hill",
-      "title": "Karthika Somavaram",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "time": "6:30 PM – 8:00 PM",
-      "url": "https://srikamakshi.org/events.html",
-      "source": "firebase-rtdb"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Monday Rudrabhishekam",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "time": "7:00 PM",
-      "url": "/events/monday-rudrabhishekam-",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2533/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Sri Kamakshi Community Center (SKCC)",
-      "city": "Morgan Hill",
-      "title": "Pooram Puja",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "time": "6:00 PM – 8:00 PM",
-      "url": "https://srikamakshi.org/events.html",
-      "source": "firebase-rtdb"
-    },
     {
       "temple": "Shiva Murugan Temple",
       "city": "Concord",
@@ -239,6 +189,36 @@
       "endDate": "2026-12-05",
       "time": "06:00 PM",
       "url": "/events/rathostavam",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Grand 1st Anniversary Celebration of Sri Narmadeshwara Pratishtapana",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "time": "09:00 AM",
+      "url": "/events/grand-1st-anniversary-celebration-of-sri-narmadeshwara-pratishtapana-",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Visakam - Tamil Archana",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2538/-/visakam-tamil-archana.html",
+      "source": "rss"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Navagraha Shanti Homam",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "time": "09:00 AM",
+      "url": "/events/navagraha-shanti-homam",
       "source": "seva-json"
     },
     {
@@ -519,6 +499,16 @@
       "endDate": "2026-12-21",
       "time": "06:30 PM",
       "url": "/events/pradosham",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Monday Rudrabhishekam",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "time": "7:00 PM",
+      "url": "/events/monday-rudrabhishekam-",
       "source": "seva-json"
     },
     {
