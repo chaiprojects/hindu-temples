@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T08:59:43.608Z",
-  "windowStart": "2026-12-02",
-  "windowEnd": "2028-01-06",
+  "generatedAt": "2026-12-03T13:21:03.578Z",
+  "windowStart": "2026-12-03",
+  "windowEnd": "2028-01-07",
   "counts": {
-    "total": 59,
-    "fromFeeds": 54,
+    "total": 60,
+    "fromFeeds": 57,
     "curated": 3,
-    "carriedForward": 2,
-    "feedsOk": 11,
-    "feedsFailed": 2
+    "carriedForward": 0,
+    "feedsOk": 13,
+    "feedsFailed": 0
   },
   "sources": [
     {
@@ -21,7 +21,7 @@
       "temple": "Shiva Murugan Temple",
       "feedType": "rss",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "temple": "Sri Ashta Lakshmi Temple",
@@ -44,8 +44,8 @@
     {
       "temple": "Shirdi Sai Parivaar",
       "feedType": "tribe",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 2
     },
     {
       "temple": "Sri Krishna Balaram Mandir",
@@ -80,8 +80,8 @@
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
       "feedType": "tribe",
-      "ok": false,
-      "error": "HTTP 500"
+      "ok": true,
+      "count": 0
     },
     {
       "temple": "Sankat Mochan Hanuman Temple (Mount Madonna)",
@@ -95,21 +95,11 @@
       "temple": "Shiva Murugan Temple",
       "city": "Concord",
       "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-02",
+      "startDate": "2026-12-03",
       "endDate": "2026-12-03",
       "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2534/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2535/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
       "source": "rss"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Yoga dharana",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "time": "7:30 PM – 9:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
     },
     {
       "temple": "Vedanta Society Berkeley",
@@ -220,6 +210,16 @@
       "time": "09:00 AM",
       "url": "/events/navagraha-shanti-homam",
       "source": "seva-json"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Karthigai Somavaram - 4",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2539/-/karthigai-somavaram-4.html",
+      "source": "rss"
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
@@ -560,6 +560,16 @@
       "time": "05:30 PM",
       "url": "/events/satyanarayana-puja",
       "source": "seva-json"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Yoga dharana",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "time": "7:30 PM – 9:00 PM",
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
     },
     {
       "temple": "Sri Siddhi Vinayaka Cultural Center (SVCC)",
