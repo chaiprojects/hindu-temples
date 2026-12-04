@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T13:21:03.578Z",
-  "windowStart": "2026-12-03",
-  "windowEnd": "2028-01-07",
+  "generatedAt": "2026-12-04T19:42:52.508Z",
+  "windowStart": "2026-12-04",
+  "windowEnd": "2028-01-08",
   "counts": {
     "total": 60,
     "fromFeeds": 57,
@@ -91,26 +91,6 @@
     }
   ],
   "events": [
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2535/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Narada Bhakti Sutra",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "time": "8:00 PM – 9:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
-    },
     {
       "temple": "Hindu Temple & Community Center",
       "city": "Sunnyvale",
@@ -250,6 +230,16 @@
       "time": "7:00 PM",
       "url": "/events/monday-rudrabhishekam-",
       "source": "seva-json"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Amavasai",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2540/-/amavasai.html",
+      "source": "rss"
     },
     {
       "temple": "Vedanta Society Berkeley",
@@ -580,6 +570,16 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Narada Bhakti Sutra",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "time": "8:00 PM – 9:00 PM",
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
     },
     {
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
