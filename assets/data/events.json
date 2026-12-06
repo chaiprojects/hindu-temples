@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T19:14:46.695Z",
-  "windowStart": "2026-12-05",
-  "windowEnd": "2028-01-09",
+  "generatedAt": "2026-12-06T19:16:05.658Z",
+  "windowStart": "2026-12-06",
+  "windowEnd": "2028-01-10",
   "counts": {
-    "total": 59,
-    "fromFeeds": 56,
+    "total": 58,
+    "fromFeeds": 55,
     "curated": 3,
     "carriedForward": 0,
     "feedsOk": 13,
@@ -21,7 +21,7 @@
       "temple": "Shiva Murugan Temple",
       "feedType": "rss",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "temple": "Sri Ashta Lakshmi Temple",
@@ -39,7 +39,7 @@
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
       "feedType": "wp-rest",
       "ok": true,
-      "count": 7
+      "count": 10
     },
     {
       "temple": "Shirdi Sai Parivaar",
@@ -57,7 +57,7 @@
       "temple": "Sri Sharadamba Temple (SEVA)",
       "feedType": "seva-json",
       "ok": true,
-      "count": 16
+      "count": 14
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
@@ -75,7 +75,7 @@
       "temple": "Hindu Temple & Community Center",
       "feedType": "js-data",
       "ok": true,
-      "count": 16
+      "count": 15
     },
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
@@ -92,64 +92,14 @@
   ],
   "events": [
     {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Sri Venkateshwara Abhishekam",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
       "temple": "Shirdi Sai Parivaar",
       "city": "Milpitas",
-      "title": "SSP SEVA Day, 2026",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "time": "9:00 AM – 2:00 PM",
-      "url": "https://shirdisaiparivaar.org/event/ssp-seva-day-2026/",
+      "title": "SSP Carnatic Music Mela – Sunday, December 6th",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "time": "1:00 PM – 6:30 PM",
+      "url": "https://shirdisaiparivaar.org/event/ssp-carnatic-music-mela-sunday-december-6th/",
       "source": "tribe"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Health & Well Being Puja & Pradhosham, Monthly Temple Pradhakshina, Monthly Medical Camp",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2537/-/health-well-being-puja-pradhosham,-monthly-temple-pradhakshina,-monthly-medical-camp.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Pradosham - Rudraabhishekam",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "time": "06:30 PM",
-      "url": "/events/pradosham",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Rathostavam & Annadanam",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "time": "06:00 PM",
-      "url": "/events/rathostavam",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Grand 1st Anniversary Celebration of Sri Narmadeshwara Pratishtapana",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "time": "09:00 AM",
-      "url": "/events/grand-1st-anniversary-celebration-of-sri-narmadeshwara-pratishtapana-",
-      "source": "seva-json"
     },
     {
       "temple": "Shiva Murugan Temple",
@@ -226,7 +176,7 @@
       "city": "Concord",
       "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
       "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
+      "endDate": "2026-12-10",
       "time": null,
       "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2541/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
       "source": "rss"
@@ -340,6 +290,16 @@
       "time": null,
       "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
       "source": "js-data"
+    },
+    {
+      "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
+      "city": "Livermore",
+      "title": "Dhanurmasa Puja & Andal Kalyanam",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "time": null,
+      "url": "https://livermoretemple.org/cms/specialevents/dhanurmasa-puja/",
+      "source": "wp-rest"
     },
     {
       "temple": "Sri Siddhi Vinayaka Cultural Center (SVCC)",
@@ -474,21 +434,21 @@
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
-      "title": "Pradosham - Rudraabhishekam",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-21",
-      "time": "06:30 PM",
-      "url": "/events/pradosham",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
       "title": "Monday Rudrabhishekam",
       "startDate": "2026-12-21",
       "endDate": "2026-12-21",
       "time": "7:00 PM",
       "url": "/events/monday-rudrabhishekam-",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Pradosham - Rudraabhishekam",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "time": "06:30 PM",
+      "url": "/events/pradosham",
       "source": "seva-json"
     },
     {
@@ -552,6 +512,16 @@
       "source": "gcal"
     },
     {
+      "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
+      "city": "Livermore",
+      "title": "Arudra Darsanam",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "time": null,
+      "url": "https://livermoretemple.org/cms/specialevents/arudra-darsanam/",
+      "source": "wp-rest"
+    },
+    {
       "temple": "Sri Siddhi Vinayaka Cultural Center (SVCC)",
       "city": "Fremont",
       "title": "Arudra Darshanam",
@@ -579,6 +549,16 @@
       "endDate": "2026-12-25",
       "time": null,
       "url": "https://livermoretemple.org/cms/specialevents/ayyappa-maha-padi-puja-celebrations/",
+      "source": "wp-rest"
+    },
+    {
+      "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
+      "city": "Livermore",
+      "title": "Ayyappa Mandala Puja Celebrations",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-25",
+      "time": null,
+      "url": "https://livermoretemple.org/cms/specialevents/ayyappa-mandala-puja-celebrations/",
       "source": "wp-rest"
     },
     {
@@ -610,6 +590,16 @@
       "time": null,
       "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
       "source": "js-data"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Rathostavam & Annadanam",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "time": "06:00 PM",
+      "url": "/events/rathostavam",
+      "source": "seva-json"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
