@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T00:30:42.876Z",
-  "windowStart": "2026-12-07",
-  "windowEnd": "2028-01-11",
+  "generatedAt": "2026-12-08T22:23:38.090Z",
+  "windowStart": "2026-12-08",
+  "windowEnd": "2028-01-12",
   "counts": {
-    "total": 58,
-    "fromFeeds": 55,
+    "total": 56,
+    "fromFeeds": 53,
     "curated": 3,
     "carriedForward": 0,
     "feedsOk": 13,
@@ -63,7 +63,7 @@
       "temple": "Sri Kamakshi Community Center (SKCC)",
       "feedType": "firebase-rtdb",
       "ok": true,
-      "count": 6
+      "count": 4
     },
     {
       "temple": "Sri Sai Temple",
@@ -91,36 +91,6 @@
     }
   ],
   "events": [
-    {
-      "temple": "Sri Kamakshi Community Center (SKCC)",
-      "city": "Morgan Hill",
-      "title": "Sri Maha Periyava Anusha Puja",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "time": "6:00 PM – 8:00 PM",
-      "url": "https://srikamakshi.org/events.html",
-      "source": "firebase-rtdb"
-    },
-    {
-      "temple": "Sri Kamakshi Community Center (SKCC)",
-      "city": "Morgan Hill",
-      "title": "Karthika Somavaram",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "time": "6:30 PM – 8:00 PM",
-      "url": "https://srikamakshi.org/events.html",
-      "source": "firebase-rtdb"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Monday Rudrabhishekam",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "time": "7:00 PM",
-      "url": "/events/monday-rudrabhishekam-",
-      "source": "seva-json"
-    },
     {
       "temple": "Shiva Murugan Temple",
       "city": "Concord",
@@ -234,21 +204,21 @@
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
-      "title": "Monday Rudrabhishekam",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "time": "7:00 PM",
-      "url": "/events/monday-rudrabhishekam-",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
       "title": "Shashthi - Archana",
       "startDate": "2026-12-14",
       "endDate": "2026-12-14",
       "time": "06:00 PM",
       "url": "/events/shashthi",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Monday Rudrabhishekam",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "time": "7:00 PM",
+      "url": "/events/monday-rudrabhishekam-",
       "source": "seva-json"
     },
     {
@@ -629,6 +599,16 @@
       "endDate": "2026-12-28",
       "time": "06:00 PM",
       "url": "/events/shashthi",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Monday Rudrabhishekam",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "time": "7:00 PM",
+      "url": "/events/monday-rudrabhishekam-",
       "source": "seva-json"
     },
     {
