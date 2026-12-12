@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T04:23:27.110Z",
-  "windowStart": "2026-12-10",
-  "windowEnd": "2028-01-14",
+  "generatedAt": "2026-12-12T04:10:42.502Z",
+  "windowStart": "2026-12-11",
+  "windowEnd": "2028-01-15",
   "counts": {
-    "total": 57,
-    "fromFeeds": 54,
+    "total": 58,
+    "fromFeeds": 55,
     "curated": 3,
     "carriedForward": 0,
     "feedsOk": 13,
@@ -57,7 +57,7 @@
       "temple": "Sri Sharadamba Temple (SEVA)",
       "feedType": "seva-json",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
@@ -91,26 +91,6 @@
     }
   ],
   "events": [
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Narada Bhakti Sutra",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
-      "time": "8:00 PM – 9:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2543/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "source": "rss"
-    },
     {
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
       "city": "Livermore",
@@ -252,6 +232,16 @@
       "source": "wp-rest"
     },
     {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Sukla Ashtami",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2548/-/sukla-ashtami.html",
+      "source": "rss"
+    },
+    {
       "temple": "Sri Siddhi Vinayaka Cultural Center (SVCC)",
       "city": "Fremont",
       "title": "Dhanur Masa Pooja",
@@ -359,6 +349,16 @@
       "endDate": "2026-12-19",
       "time": "06:00 PM",
       "url": "/events/geeta-jayanti",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Vaikuntha Ekadashi",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "time": "09:00 AM",
+      "url": "/events/vaikuntha-ekadashi",
       "source": "seva-json"
     },
     {
@@ -618,6 +618,16 @@
       "startDate": "2026-12-30",
       "endDate": "2026-12-30",
       "time": "7:30 PM – 9:00 PM",
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Narada Bhakti Sutra",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "time": "8:00 PM – 9:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
     },
