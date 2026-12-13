@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T04:10:42.502Z",
-  "windowStart": "2026-12-11",
-  "windowEnd": "2028-01-15",
+  "generatedAt": "2026-12-13T02:51:11.288Z",
+  "windowStart": "2026-12-12",
+  "windowEnd": "2028-01-16",
   "counts": {
     "total": 58,
     "fromFeeds": 55,
@@ -39,7 +39,7 @@
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
       "feedType": "wp-rest",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "temple": "Shirdi Sai Parivaar",
@@ -51,7 +51,7 @@
       "temple": "Sri Krishna Balaram Mandir",
       "feedType": "tribe",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -92,16 +92,6 @@
   ],
   "events": [
     {
-      "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
-      "city": "Livermore",
-      "title": "2026-2027 Shri Adhyayana Utsavam",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "time": null,
-      "url": "https://livermoretemple.org/cms/specialevents/shri-adhyayana-utsavam/",
-      "source": "wp-rest"
-    },
-    {
       "temple": "Hindu Temple & Community Center",
       "city": "Sunnyvale",
       "title": "Karthikeya Abhishekam",
@@ -117,19 +107,9 @@
       "title": "Sai Satcharita Parayan",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
-      "time": "8:00 AM – 8:00 PM",
+      "time": "8:00 AM – 8:00 AM",
       "url": "https://shirdisaiparivaar.org/event/sai-satcharita-parayan/",
       "source": "tribe"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Sukla Chaturthi",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-12",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2544/-/sukla-chaturthi.html",
-      "source": "rss"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -262,6 +242,16 @@
       "source": "gcal"
     },
     {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2549/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "source": "rss"
+    },
+    {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
       "title": "Narada Bhakti Sutra",
@@ -390,6 +380,16 @@
       "time": null,
       "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
       "source": "js-data"
+    },
+    {
+      "temple": "Sri Krishna Balaram Mandir",
+      "city": "Milpitas",
+      "title": "Grand Vaikuntha Ekadasi & Gita Jayanthi Celebrations",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "time": "5:00 AM – 7:30 PM",
+      "url": "https://www.kbmandir.org/event/grand-vaikuntha-ekadasi-gita-jayanthi-celebrations-2/",
+      "source": "tribe"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
