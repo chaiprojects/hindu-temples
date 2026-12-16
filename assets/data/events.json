@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15T08:38:24.601Z",
+  "generatedAt": "2026-12-16T05:01:18.959Z",
   "windowStart": "2026-12-15",
   "windowEnd": "2028-01-19",
   "counts": {
     "total": 52,
-    "fromFeeds": 49,
+    "fromFeeds": 48,
     "curated": 3,
-    "carriedForward": 0,
-    "feedsOk": 13,
-    "feedsFailed": 0
+    "carriedForward": 1,
+    "feedsOk": 11,
+    "feedsFailed": 2
   },
   "sources": [
     {
@@ -50,8 +50,8 @@
     {
       "temple": "Sri Krishna Balaram Mandir",
       "feedType": "tribe",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -80,8 +80,8 @@
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
       "feedType": "tribe",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "temple": "Sankat Mochan Hanuman Temple (Mount Madonna)",
@@ -110,16 +110,6 @@
       "time": null,
       "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
       "source": "js-data"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Margazhi MAasa Begins",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2547/-/margazhi-maasa-begins.html",
-      "source": "rss"
     },
     {
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
@@ -320,6 +310,16 @@
       "time": null,
       "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
       "source": "js-data"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Margazhi Sangamam - Cultural Festival & Vaikunda Ekadasi",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2552/-/margazhi-sangamam-cultural-festival-vaikunda-ekadasi.html",
+      "source": "rss"
     },
     {
       "temple": "Sri Krishna Balaram Mandir",
