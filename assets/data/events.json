@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T20:16:47.232Z",
-  "windowStart": "2026-12-16",
-  "windowEnd": "2028-01-20",
+  "generatedAt": "2026-12-17T17:13:07.203Z",
+  "windowStart": "2026-12-17",
+  "windowEnd": "2028-01-21",
   "counts": {
-    "total": 54,
-    "fromFeeds": 50,
+    "total": 65,
+    "fromFeeds": 62,
     "curated": 3,
-    "carriedForward": 1,
-    "feedsOk": 12,
-    "feedsFailed": 1
+    "carriedForward": 0,
+    "feedsOk": 13,
+    "feedsFailed": 0
   },
   "sources": [
     {
@@ -50,14 +50,14 @@
     {
       "temple": "Sri Krishna Balaram Mandir",
       "feedType": "tribe",
-      "ok": false,
-      "error": "This operation was aborted"
+      "ok": true,
+      "count": 1
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "feedType": "seva-json",
       "ok": true,
-      "count": 11
+      "count": 22
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
@@ -92,16 +92,6 @@
   ],
   "events": [
     {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Sukla Ashtami",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-16",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2548/-/sukla-ashtami.html",
-      "source": "rss"
-    },
-    {
       "temple": "Sri Siddhi Vinayaka Cultural Center (SVCC)",
       "city": "Fremont",
       "title": "Dhanur Masa Pooja",
@@ -110,16 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Yoga dharana",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-16",
-      "time": "7:30 PM – 9:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
     },
     {
       "temple": "Shiva Murugan Temple",
@@ -234,6 +214,16 @@
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
+      "title": "Vaikuntha Ekadashi",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "time": "09:00 AM",
+      "url": "/events/vaikuntha-ekadashi",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
       "title": "Rathostavam & Annadanam",
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
@@ -244,11 +234,11 @@
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
-      "title": "Vaikuntha Ekadashi",
+      "title": "Vaikuntha Ekadashi – Vishnu Sahasranama Parayana – Day 1 – Vishnu Sahasranama",
       "startDate": "2026-12-19",
       "endDate": "2026-12-19",
-      "time": "09:00 AM",
-      "url": "/events/vaikuntha-ekadashi",
+      "time": "02:00 PM",
+      "url": "/events/vaikuntha-ekadashi-vishnu-sahasranama",
       "source": "seva-json"
     },
     {
@@ -304,6 +294,16 @@
     {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
+      "title": "Morning lecture - Jesus the Kingdom of God",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "time": "11:00 AM – 12:00 PM",
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
       "title": "Evening Class - Viveka Chudamani",
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
@@ -312,14 +312,14 @@
       "source": "gcal"
     },
     {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Morning lecture - Jesus the Kingdom of God",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "time": "11:00 AM – 12:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Karthigai & Pradhosham",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2553/-/karthigai-pradhosham.html",
+      "source": "rss"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -424,20 +424,20 @@
     {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
-      "title": "Christmas Eve and New Year's Eve Celebration",
+      "title": "Narada Bhakti Sutra",
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
-      "time": "7:00 PM – 9:00 PM",
+      "time": "8:00 PM – 9:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
     },
     {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
-      "title": "Narada Bhakti Sutra",
+      "title": "Christmas Eve and New Year's Eve Celebration",
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
-      "time": "8:00 PM – 9:00 PM",
+      "time": "7:00 PM – 9:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
     },
@@ -514,7 +514,7 @@
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
-      "title": "Sankatahara Chaturthi",
+      "title": "Sankashti Chaturthi",
       "startDate": "2026-12-26",
       "endDate": "2026-12-26",
       "time": "06:30 PM",
@@ -602,6 +602,46 @@
       "source": "firebase-rtdb"
     },
     {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Rathostavam & Annadanam",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "time": "06:00 PM",
+      "url": "/events/rathostavam",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Pradosham - Rudraabhishekam",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "time": "06:30 PM",
+      "url": "/events/pradosham",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Monday Rudrabhishekam",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "time": "7:00 PM",
+      "url": "/events/monday-rudrabhishekam-",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Yoga dharana",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-06",
+      "time": "7:30 PM – 9:00 PM",
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
+    },
+    {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
       "title": "Winter Recess",
@@ -610,6 +650,76 @@
       "time": null,
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Shashthi - Archana",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-13",
+      "time": "06:00 PM",
+      "url": "/events/shashthi",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Pradosham - Rudraabhishekam",
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "time": "06:30 PM",
+      "url": "/events/pradosham",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Poornima - Satyanarayana Pooja",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-21",
+      "time": "05:30 PM",
+      "url": "/events/satyanarayana-puja",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Sankashti Chaturthi",
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "time": "06:30 PM",
+      "url": "/events/sankatahara-chaturthi",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Shashthi - Archana",
+      "startDate": "2027-01-27",
+      "endDate": "2027-01-27",
+      "time": "06:00 PM",
+      "url": "/events/shashthi",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Poornima - Satyanarayana Pooja",
+      "startDate": "2027-02-19",
+      "endDate": "2027-02-19",
+      "time": "05:30 PM",
+      "url": "/events/satyanarayana-puja",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Sankashti Chaturthi",
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-23",
+      "time": "06:30 PM",
+      "url": "/events/sankatahara-chaturthi",
+      "source": "seva-json"
     },
     {
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
