@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T16:45:56.574Z",
-  "windowStart": "2026-12-18",
-  "windowEnd": "2028-01-22",
+  "generatedAt": "2026-12-19T15:54:30.268Z",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2028-01-23",
   "counts": {
-    "total": 64,
-    "fromFeeds": 61,
+    "total": 63,
+    "fromFeeds": 55,
     "curated": 3,
-    "carriedForward": 0,
-    "feedsOk": 13,
-    "feedsFailed": 0
+    "carriedForward": 5,
+    "feedsOk": 8,
+    "feedsFailed": 5
   },
   "sources": [
     {
@@ -20,20 +20,20 @@
     {
       "temple": "Shiva Murugan Temple",
       "feedType": "rss",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "error": "HTTP 415"
     },
     {
       "temple": "Sri Ashta Lakshmi Temple",
       "feedType": "tribe",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "temple": "Vijay's Sherawali Temple (East Bay Hindu Community Center)",
       "feedType": "tribe",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
@@ -50,8 +50,8 @@
     {
       "temple": "Sri Krishna Balaram Mandir",
       "feedType": "tribe",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -80,8 +80,8 @@
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
       "feedType": "tribe",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "temple": "Sankat Mochan Hanuman Temple (Mount Madonna)",
@@ -100,16 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2550/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "source": "rss"
     },
     {
       "temple": "Hindu Temple & Community Center",
@@ -274,20 +264,20 @@
     {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
-      "title": "Morning lecture - Jesus the Kingdom of God",
+      "title": "Evening Class - Viveka Chudamani",
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
-      "time": "11:00 AM – 12:00 PM",
+      "time": "6:00 PM – 9:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
     },
     {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
-      "title": "Evening Class - Viveka Chudamani",
+      "title": "Morning lecture - Jesus the Kingdom of God",
       "startDate": "2026-12-20",
       "endDate": "2026-12-20",
-      "time": "6:00 PM – 9:00 PM",
+      "time": "11:00 AM – 12:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
     },
@@ -414,20 +404,20 @@
     {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
-      "title": "Christmas Eve and New Year's Eve Celebration",
+      "title": "Narada Bhakti Sutra",
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
-      "time": "7:00 PM – 9:00 PM",
+      "time": "8:00 PM – 9:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
     },
     {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
-      "title": "Narada Bhakti Sutra",
+      "title": "Christmas Eve and New Year's Eve Celebration",
       "startDate": "2026-12-24",
       "endDate": "2026-12-24",
-      "time": "8:00 PM – 9:00 PM",
+      "time": "7:00 PM – 9:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
     },
