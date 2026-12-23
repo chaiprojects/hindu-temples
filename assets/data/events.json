@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T17:58:22.375Z",
-  "windowStart": "2026-12-22",
-  "windowEnd": "2028-01-26",
+  "generatedAt": "2026-12-23T17:53:52.293Z",
+  "windowStart": "2026-12-23",
+  "windowEnd": "2028-01-27",
   "counts": {
-    "total": 48,
-    "fromFeeds": 46,
+    "total": 47,
+    "fromFeeds": 45,
     "curated": 2,
     "carriedForward": 0,
     "feedsOk": 12,
@@ -63,7 +63,7 @@
       "temple": "Sri Kamakshi Community Center (SKCC)",
       "feedType": "firebase-rtdb",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "temple": "Sri Sai Temple",
@@ -100,26 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-22",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2554/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Sri Kamakshi Community Center (SKCC)",
-      "city": "Morgan Hill",
-      "title": "Nava-Avarana (Pournami) Puja",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-22",
-      "time": "6:00 PM – 8:00 PM",
-      "url": "https://srikamakshi.org/events.html",
-      "source": "firebase-rtdb"
     },
     {
       "temple": "Hindu Temple & Community Center",
@@ -340,6 +320,16 @@
       "time": null,
       "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
       "source": "js-data"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Ganesha, Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2559/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "source": "rss"
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
