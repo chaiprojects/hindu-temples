@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T17:53:52.293Z",
-  "windowStart": "2026-12-23",
-  "windowEnd": "2028-01-27",
+  "generatedAt": "2026-12-24T17:42:56.619Z",
+  "windowStart": "2026-12-24",
+  "windowEnd": "2028-01-28",
   "counts": {
-    "total": 47,
-    "fromFeeds": 45,
+    "total": 45,
+    "fromFeeds": 43,
     "curated": 2,
     "carriedForward": 0,
     "feedsOk": 12,
@@ -45,7 +45,7 @@
       "temple": "Shirdi Sai Parivaar",
       "feedType": "tribe",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "temple": "Sri Krishna Balaram Mandir",
@@ -57,7 +57,7 @@
       "temple": "Sri Sharadamba Temple (SEVA)",
       "feedType": "seva-json",
       "ok": true,
-      "count": 19
+      "count": 18
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
@@ -75,7 +75,7 @@
       "temple": "Hindu Temple & Community Center",
       "feedType": "js-data",
       "ok": true,
-      "count": 6
+      "count": 4
     },
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
@@ -100,66 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Purnima Satyanarayan Katha",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Dattatraya Jayanthi",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Purnima",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2555/-/purnima.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Dattatreya Jayanti",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "time": "06:00 PM",
-      "url": "/events/dattatreya-jayanti",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Poornima - Satyanarayana Pooja",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "time": "05:30 PM",
-      "url": "/events/satyanarayana-puja",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Yoga dharana",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
-      "time": "7:30 PM – 9:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
     },
     {
       "temple": "Shiva Murugan Temple",
@@ -332,6 +272,16 @@
       "source": "rss"
     },
     {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Krishna Sashti",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2560/-/krishna-sashti.html",
+      "source": "rss"
+    },
+    {
       "temple": "Sri Kamakshi Community Center (SKCC)",
       "city": "Morgan Hill",
       "title": "Pooram Puja",
@@ -370,6 +320,16 @@
       "time": "7:30 PM – 9:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
+    },
+    {
+      "temple": "Shirdi Sai Parivaar",
+      "city": "Milpitas",
+      "title": "SSP New Year Event -2026",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "time": null,
+      "url": "https://shirdisaiparivaar.org/event/ssp-new-year-event-2026/",
+      "source": "tribe"
     },
     {
       "temple": "Vedanta Society Berkeley",
@@ -482,6 +442,16 @@
       "source": "seva-json"
     },
     {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Yoga dharana",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-13",
+      "time": "7:30 PM – 9:00 PM",
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
+    },
+    {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
       "title": "Pradosham - Rudraabhishekam",
@@ -497,7 +467,7 @@
       "title": "Poornima - Satyanarayana Pooja",
       "startDate": "2027-01-21",
       "endDate": "2027-01-21",
-      "time": "05:30 PM",
+      "time": "06:30 PM",
       "url": "/events/satyanarayana-puja",
       "source": "seva-json"
     },
@@ -537,7 +507,7 @@
       "title": "Poornima - Satyanarayana Pooja",
       "startDate": "2027-02-19",
       "endDate": "2027-02-19",
-      "time": "05:30 PM",
+      "time": "06:30 PM",
       "url": "/events/satyanarayana-puja",
       "source": "seva-json"
     },
@@ -549,6 +519,16 @@
       "endDate": "2027-02-23",
       "time": "06:30 PM",
       "url": "/events/sankatahara-chaturthi",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Poornima - Satyanarayana Pooja",
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "time": "06:30 PM",
+      "url": "/events/satyanarayana-puja",
       "source": "seva-json"
     },
     {
