@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T17:42:56.619Z",
-  "windowStart": "2026-12-24",
-  "windowEnd": "2028-01-28",
+  "generatedAt": "2026-12-25T17:43:52.390Z",
+  "windowStart": "2026-12-25",
+  "windowEnd": "2028-01-29",
   "counts": {
-    "total": 45,
-    "fromFeeds": 43,
-    "curated": 2,
+    "total": 49,
+    "fromFeeds": 48,
+    "curated": 1,
     "carriedForward": 0,
     "feedsOk": 12,
     "feedsFailed": 1
@@ -15,7 +15,7 @@
       "temple": "Vedanta Society Berkeley",
       "feedType": "gcal",
       "ok": true,
-      "count": 8
+      "count": 6
     },
     {
       "temple": "Shiva Murugan Temple",
@@ -39,7 +39,7 @@
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
       "feedType": "wp-rest",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "temple": "Shirdi Sai Parivaar",
@@ -63,7 +63,7 @@
       "temple": "Sri Kamakshi Community Center (SKCC)",
       "feedType": "firebase-rtdb",
       "ok": true,
-      "count": 2
+      "count": 10
     },
     {
       "temple": "Sri Sai Temple",
@@ -100,56 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Arudra Darshanam - Natarajar Abhishekam",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2556/-/arudra-darshanam-natarajar-abhishekam.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
-      "city": "Livermore",
-      "title": "Arudra Darsanam",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "time": null,
-      "url": "https://livermoretemple.org/cms/specialevents/arudra-darsanam/",
-      "source": "wp-rest"
-    },
-    {
-      "temple": "Sri Siddhi Vinayaka Cultural Center (SVCC)",
-      "city": "Fremont",
-      "title": "Arudra Darshanam",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "time": null,
-      "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
-      "source": "curated"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Narada Bhakti Sutra",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "time": "8:00 PM – 9:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Christmas Eve and New Year's Eve Celebration",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
-      "time": "7:00 PM – 9:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
     },
     {
       "temple": "Shiva Murugan Temple",
@@ -312,6 +262,16 @@
       "source": "seva-json"
     },
     {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2561/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "source": "rss"
+    },
+    {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
       "title": "Yoga dharana",
@@ -370,6 +330,16 @@
       "time": "06:00 PM",
       "url": "/events/rathostavam",
       "source": "seva-json"
+    },
+    {
+      "temple": "Sri Kamakshi Community Center (SKCC)",
+      "city": "Morgan Hill",
+      "title": "Sri Maha Periyava Anusha Puja",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "time": "6:00 PM – 8:00 PM",
+      "url": "https://srikamakshi.org/events.html",
+      "source": "firebase-rtdb"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -462,6 +432,16 @@
       "source": "seva-json"
     },
     {
+      "temple": "Sri Kamakshi Community Center (SKCC)",
+      "city": "Morgan Hill",
+      "title": "Nava-Avarana (Pournami) Puja",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "time": "6:00 PM – 8:00 PM",
+      "url": "https://srikamakshi.org/events.html",
+      "source": "firebase-rtdb"
+    },
+    {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
       "title": "Poornima - Satyanarayana Pooja",
@@ -470,6 +450,16 @@
       "time": "06:30 PM",
       "url": "/events/satyanarayana-puja",
       "source": "seva-json"
+    },
+    {
+      "temple": "Sri Kamakshi Community Center (SKCC)",
+      "city": "Morgan Hill",
+      "title": "Pooram Puja",
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "time": "6:00 PM – 8:00 PM",
+      "url": "https://srikamakshi.org/events.html",
+      "source": "firebase-rtdb"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -492,6 +482,16 @@
       "source": "seva-json"
     },
     {
+      "temple": "Sri Kamakshi Community Center (SKCC)",
+      "city": "Morgan Hill",
+      "title": "Sri Maha Periyava Anusha Puja",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "time": "6:00 PM – 8:00 PM",
+      "url": "https://srikamakshi.org/events.html",
+      "source": "firebase-rtdb"
+    },
+    {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
       "title": "Pradosham - Rudraabhishekam",
@@ -500,6 +500,16 @@
       "time": "06:30 PM",
       "url": "/events/pradosham",
       "source": "seva-json"
+    },
+    {
+      "temple": "Sri Kamakshi Community Center (SKCC)",
+      "city": "Morgan Hill",
+      "title": "Nava-Avarana (Pournami) Puja",
+      "startDate": "2027-02-19",
+      "endDate": "2027-02-19",
+      "time": "6:00 PM – 8:00 PM",
+      "url": "https://srikamakshi.org/events.html",
+      "source": "firebase-rtdb"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -512,6 +522,16 @@
       "source": "seva-json"
     },
     {
+      "temple": "Sri Kamakshi Community Center (SKCC)",
+      "city": "Morgan Hill",
+      "title": "Pooram Puja",
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "time": "6:00 PM – 8:00 PM",
+      "url": "https://srikamakshi.org/events.html",
+      "source": "firebase-rtdb"
+    },
+    {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
       "title": "Sankashti Chaturthi",
@@ -520,6 +540,26 @@
       "time": "06:30 PM",
       "url": "/events/sankatahara-chaturthi",
       "source": "seva-json"
+    },
+    {
+      "temple": "Sri Kamakshi Community Center (SKCC)",
+      "city": "Morgan Hill",
+      "title": "Sri Maha Periyava Anusha Puja",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "time": "6:00 PM – 8:00 PM",
+      "url": "https://srikamakshi.org/events.html",
+      "source": "firebase-rtdb"
+    },
+    {
+      "temple": "Sri Kamakshi Community Center (SKCC)",
+      "city": "Morgan Hill",
+      "title": "Nava-Avarana (Pournami) Puja",
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "time": "6:00 PM – 8:00 PM",
+      "url": "https://srikamakshi.org/events.html",
+      "source": "firebase-rtdb"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
