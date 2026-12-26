@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-25T17:43:52.390Z",
-  "windowStart": "2026-12-25",
-  "windowEnd": "2028-01-29",
+  "generatedAt": "2026-12-26T16:51:37.808Z",
+  "windowStart": "2026-12-26",
+  "windowEnd": "2028-01-30",
   "counts": {
-    "total": 49,
-    "fromFeeds": 48,
+    "total": 47,
+    "fromFeeds": 42,
     "curated": 1,
-    "carriedForward": 0,
-    "feedsOk": 12,
-    "feedsFailed": 1
+    "carriedForward": 4,
+    "feedsOk": 9,
+    "feedsFailed": 4
   },
   "sources": [
     {
       "temple": "Vedanta Society Berkeley",
       "feedType": "gcal",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "temple": "Shiva Murugan Temple",
       "feedType": "rss",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "error": "HTTP 415"
     },
     {
       "temple": "Sri Ashta Lakshmi Temple",
       "feedType": "tribe",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "temple": "Vijay's Sherawali Temple (East Bay Hindu Community Center)",
@@ -39,7 +39,7 @@
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
       "feedType": "wp-rest",
       "ok": true,
-      "count": 4
+      "count": 2
     },
     {
       "temple": "Shirdi Sai Parivaar",
@@ -50,8 +50,8 @@
     {
       "temple": "Sri Krishna Balaram Mandir",
       "feedType": "tribe",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "fetch failed"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -81,7 +81,7 @@
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
       "feedType": "tribe",
       "ok": false,
-      "error": "HTTP 404"
+      "error": "fetch failed"
     },
     {
       "temple": "Sankat Mochan Hanuman Temple (Mount Madonna)",
@@ -100,46 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-25",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2557/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
-      "city": "Livermore",
-      "title": "Ayyappa Maha Padi Puja Celebrations",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-25",
-      "time": null,
-      "url": "https://livermoretemple.org/cms/specialevents/ayyappa-maha-padi-puja-celebrations/",
-      "source": "wp-rest"
-    },
-    {
-      "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
-      "city": "Livermore",
-      "title": "Ayyappa Mandala Puja Celebrations",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-25",
-      "time": null,
-      "url": "https://livermoretemple.org/cms/specialevents/ayyappa-mandala-puja-celebrations/",
-      "source": "wp-rest"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Winter Recess",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-29",
-      "time": null,
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
     },
     {
       "temple": "Hindu Temple & Community Center",
@@ -200,6 +160,16 @@
       "time": "06:00 PM",
       "url": "/events/rathostavam",
       "source": "seva-json"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Winter Recess",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-29",
+      "time": null,
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
     },
     {
       "temple": "Hindu Temple & Community Center",
@@ -340,6 +310,16 @@
       "time": "6:00 PM – 8:00 PM",
       "url": "https://srikamakshi.org/events.html",
       "source": "firebase-rtdb"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "174th Birth Anniversary Celebration of Holy Mother Sarada Devi",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "time": "3:00 PM – 5:00 PM",
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
