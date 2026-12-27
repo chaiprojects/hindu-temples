@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T16:51:37.808Z",
-  "windowStart": "2026-12-26",
-  "windowEnd": "2028-01-30",
+  "generatedAt": "2026-12-27T17:22:47.858Z",
+  "windowStart": "2026-12-27",
+  "windowEnd": "2028-01-31",
   "counts": {
-    "total": 47,
-    "fromFeeds": 42,
+    "total": 45,
+    "fromFeeds": 44,
     "curated": 1,
-    "carriedForward": 4,
-    "feedsOk": 9,
-    "feedsFailed": 4
+    "carriedForward": 0,
+    "feedsOk": 12,
+    "feedsFailed": 1
   },
   "sources": [
     {
@@ -20,14 +20,14 @@
     {
       "temple": "Shiva Murugan Temple",
       "feedType": "rss",
-      "ok": false,
-      "error": "HTTP 415"
+      "ok": true,
+      "count": 5
     },
     {
       "temple": "Sri Ashta Lakshmi Temple",
       "feedType": "tribe",
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 0
     },
     {
       "temple": "Vijay's Sherawali Temple (East Bay Hindu Community Center)",
@@ -50,8 +50,8 @@
     {
       "temple": "Sri Krishna Balaram Mandir",
       "feedType": "tribe",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -75,13 +75,13 @@
       "temple": "Hindu Temple & Community Center",
       "feedType": "js-data",
       "ok": true,
-      "count": 4
+      "count": 1
     },
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
       "feedType": "tribe",
       "ok": false,
-      "error": "fetch failed"
+      "error": "HTTP 404"
     },
     {
       "temple": "Sankat Mochan Hanuman Temple (Mount Madonna)",
@@ -104,76 +104,6 @@
     {
       "temple": "Hindu Temple & Community Center",
       "city": "Sunnyvale",
-      "title": "Jagannath Pooja",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Sankata Hara Chaturthi",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Ganesha Abhishekam",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Sankatahara Chaturthi",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2558/-/sankatahara-chaturthi.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Sankashti Chaturthi",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "time": "06:30 PM",
-      "url": "/events/sankatahara-chaturthi",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Sri Sharadamba Temple (SEVA)",
-      "city": "Milpitas",
-      "title": "Rathostavam & Annadanam",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-26",
-      "time": "06:00 PM",
-      "url": "/events/rathostavam",
-      "source": "seva-json"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Winter Recess",
-      "startDate": "2026-12-26",
-      "endDate": "2026-12-29",
-      "time": null,
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
-    },
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
       "title": "Lakshmi Narasimha Abhishekam",
       "startDate": "2026-12-27",
       "endDate": "2026-12-27",
@@ -190,6 +120,16 @@
       "time": null,
       "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2559/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
       "source": "rss"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Winter Recess",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-29",
+      "time": null,
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
     },
     {
       "temple": "Shiva Murugan Temple",
@@ -242,6 +182,16 @@
       "source": "rss"
     },
     {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Krishna Ashtami",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2562/-/krishna-ashtami.html",
+      "source": "rss"
+    },
+    {
       "temple": "Vedanta Society Berkeley",
       "city": "Berkeley",
       "title": "Yoga dharana",
@@ -260,6 +210,16 @@
       "time": null,
       "url": "https://shirdisaiparivaar.org/event/ssp-new-year-event-2026/",
       "source": "tribe"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2563/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "source": "rss"
     },
     {
       "temple": "Vedanta Society Berkeley",
@@ -404,6 +364,16 @@
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
       "city": "Milpitas",
+      "title": "Rathostavam & Annadanam",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "time": "06:00 PM",
+      "url": "/events/rathostavam",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
       "title": "Pradosham - Rudraabhishekam",
       "startDate": "2027-01-19",
       "endDate": "2027-01-19",
@@ -447,7 +417,7 @@
       "title": "Sankashti Chaturthi",
       "startDate": "2027-01-24",
       "endDate": "2027-01-24",
-      "time": "06:30 PM",
+      "time": "05:30 PM",
       "url": "/events/sankatahara-chaturthi",
       "source": "seva-json"
     },
@@ -517,7 +487,7 @@
       "title": "Sankashti Chaturthi",
       "startDate": "2027-02-23",
       "endDate": "2027-02-23",
-      "time": "06:30 PM",
+      "time": "05:30 PM",
       "url": "/events/sankatahara-chaturthi",
       "source": "seva-json"
     },
@@ -549,6 +519,16 @@
       "endDate": "2027-03-21",
       "time": "06:30 PM",
       "url": "/events/satyanarayana-puja",
+      "source": "seva-json"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "Sankashti Chaturthi",
+      "startDate": "2027-03-25",
+      "endDate": "2027-03-25",
+      "time": "05:30 PM",
+      "url": "/events/sankatahara-chaturthi",
       "source": "seva-json"
     },
     {
