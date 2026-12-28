@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T17:22:47.858Z",
-  "windowStart": "2026-12-27",
-  "windowEnd": "2028-01-31",
+  "generatedAt": "2026-12-28T21:29:28.818Z",
+  "windowStart": "2026-12-28",
+  "windowEnd": "2028-02-01",
   "counts": {
     "total": 45,
     "fromFeeds": 44,
@@ -57,7 +57,7 @@
       "temple": "Sri Sharadamba Temple (SEVA)",
       "feedType": "seva-json",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "temple": "Sri Kamakshi Community Center (SKCC)",
@@ -75,7 +75,7 @@
       "temple": "Hindu Temple & Community Center",
       "feedType": "js-data",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "temple": "Vallejo Hindu Temple (Hindu Community Temple)",
@@ -100,36 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Hindu Temple & Community Center",
-      "city": "Sunnyvale",
-      "title": "Lakshmi Narasimha Abhishekam",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "time": null,
-      "url": "https://www.sunnyvale-hindutemple.org/new-temple-site/festivals.php",
-      "source": "js-data"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Ganesha, Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-27",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2559/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Winter Recess",
-      "startDate": "2026-12-27",
-      "endDate": "2026-12-29",
-      "time": null,
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
     },
     {
       "temple": "Shiva Murugan Temple",
@@ -170,6 +140,16 @@
       "time": "7:00 PM",
       "url": "/events/monday-rudrabhishekam-",
       "source": "seva-json"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Winter Recess",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-29",
+      "time": null,
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
     },
     {
       "temple": "Shiva Murugan Temple",
@@ -232,6 +212,16 @@
       "source": "gcal"
     },
     {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "New Year's Day Celebrations",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2564/-/new-year-s-day-celebrations.html",
+      "source": "rss"
+    },
+    {
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
       "city": "Livermore",
       "title": "Donating 70 Cents A Day",
@@ -250,6 +240,16 @@
       "time": "9:00 AM",
       "url": "https://srikamakshi.org/events.html",
       "source": "firebase-rtdb"
+    },
+    {
+      "temple": "Sri Sharadamba Temple (SEVA)",
+      "city": "Milpitas",
+      "title": "New Year Celebrations 2027",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "time": "08:30 AM",
+      "url": "/events/new-year-celebrations-2027",
+      "source": "seva-json"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -417,7 +417,7 @@
       "title": "Sankashti Chaturthi",
       "startDate": "2027-01-24",
       "endDate": "2027-01-24",
-      "time": "05:30 PM",
+      "time": "06:30 PM",
       "url": "/events/sankatahara-chaturthi",
       "source": "seva-json"
     },
@@ -487,7 +487,7 @@
       "title": "Sankashti Chaturthi",
       "startDate": "2027-02-23",
       "endDate": "2027-02-23",
-      "time": "05:30 PM",
+      "time": "06:30 PM",
       "url": "/events/sankatahara-chaturthi",
       "source": "seva-json"
     },
@@ -527,7 +527,7 @@
       "title": "Sankashti Chaturthi",
       "startDate": "2027-03-25",
       "endDate": "2027-03-25",
-      "time": "05:30 PM",
+      "time": "06:30 PM",
       "url": "/events/sankatahara-chaturthi",
       "source": "seva-json"
     },
