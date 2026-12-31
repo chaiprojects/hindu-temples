@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T23:23:09.082Z",
-  "windowStart": "2026-12-30",
-  "windowEnd": "2028-02-03",
+  "generatedAt": "2026-12-31T18:43:27.519Z",
+  "windowStart": "2026-12-31",
+  "windowEnd": "2028-02-04",
   "counts": {
     "total": 90,
     "fromFeeds": 89,
@@ -100,26 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Krishna Ashtami",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2562/-/krishna-ashtami.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Yoga dharana",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "time": "7:30 PM – 9:00 PM",
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
     },
     {
       "temple": "Shirdi Sai Parivaar",
@@ -280,6 +260,16 @@
       "time": "3:00 PM – 5:00 PM",
       "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
       "source": "gcal"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Pradhosham",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2567/-/pradhosham.html",
+      "source": "rss"
     },
     {
       "temple": "Sri Sharadamba Temple (SEVA)",
@@ -530,6 +520,16 @@
       "time": "6:00 PM – 8:00 PM",
       "url": "https://srikamakshi.org/events.html",
       "source": "firebase-rtdb"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Yoga dharana",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-20",
+      "time": "7:30 PM – 9:00 PM",
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
     },
     {
       "temple": "Hindu Temple & Community Center",
