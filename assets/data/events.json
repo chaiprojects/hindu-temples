@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T18:43:27.519Z",
-  "windowStart": "2026-12-31",
-  "windowEnd": "2028-02-04",
+  "generatedAt": "2027-01-01T18:51:28.352Z",
+  "windowStart": "2027-01-01",
+  "windowEnd": "2028-02-05",
   "counts": {
-    "total": 90,
-    "fromFeeds": 89,
+    "total": 89,
+    "fromFeeds": 88,
     "curated": 1,
     "carriedForward": 0,
     "feedsOk": 12,
@@ -45,7 +45,7 @@
       "temple": "Shirdi Sai Parivaar",
       "feedType": "tribe",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "temple": "Sri Krishna Balaram Mandir",
@@ -100,36 +100,6 @@
       "time": null,
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/3",
       "source": "curated"
-    },
-    {
-      "temple": "Shirdi Sai Parivaar",
-      "city": "Milpitas",
-      "title": "SSP New Year Event -2026",
-      "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
-      "time": null,
-      "url": "https://shirdisaiparivaar.org/event/ssp-new-year-event-2026/",
-      "source": "tribe"
-    },
-    {
-      "temple": "Shiva Murugan Temple",
-      "city": "Concord",
-      "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
-      "time": null,
-      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2563/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "source": "rss"
-    },
-    {
-      "temple": "Vedanta Society Berkeley",
-      "city": "Berkeley",
-      "title": "Winter Recess",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-05",
-      "time": null,
-      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
-      "source": "gcal"
     },
     {
       "temple": "Hindu Temple & Community Center",
@@ -200,6 +170,16 @@
       "time": "08:30 AM",
       "url": "/events/new-year-celebrations-2027",
       "source": "seva-json"
+    },
+    {
+      "temple": "Vedanta Society Berkeley",
+      "city": "Berkeley",
+      "title": "Winter Recess",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-05",
+      "time": null,
+      "url": "https://www.vedantaberkeley.org/category/upcoming-events/",
+      "source": "gcal"
     },
     {
       "temple": "Hindu Temple & Community Center",
@@ -290,6 +270,16 @@
       "time": "7:00 PM",
       "url": "/events/monday-rudrabhishekam-",
       "source": "seva-json"
+    },
+    {
+      "temple": "Shiva Murugan Temple",
+      "city": "Concord",
+      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-05",
+      "time": null,
+      "url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2568/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "source": "rss"
     },
     {
       "temple": "Shiva Vishnu Temple (Hindu Community & Cultural Center)",
